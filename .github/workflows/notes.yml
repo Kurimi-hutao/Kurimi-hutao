@@ -1,0 +1,26 @@
+name: Refresh quantum notes
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 10 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-quantum-notes
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read and validate public lesson titles
+        run: python3 scripts/notes.py
+      - name: Commit only changed profile links
+        run: |
+          git add -- README.md README.zh-CN.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh links to quantum mechanics notes"
+          git push
