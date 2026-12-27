@@ -20,9 +20,9 @@ I write short lessons in Chinese, following questions from wave–particle duali
 ## Quantum mechanics notes
 
 <!-- quantum:start -->
+- [45　相位翻转码——如何保护量子态的相对相位？](https://joestarzhang.cn/article--quantum-mechanics-lesson-045.html)
 - [44　量子纠错——如何保护未知量子态？](https://joestarzhang.cn/article--quantum-mechanics-lesson-044.html)
 - [43　Lindblad 主方程——如何连续描述开放量子系统的演化？](https://joestarzhang.cn/article--quantum-mechanics-lesson-043.html)
-- [42　振幅阻尼信道——如何描述量子比特的能量弛豫？](https://joestarzhang.cn/article--quantum-mechanics-lesson-042.html)
 <!-- quantum:end -->
 
 [Browse all posts →](https://joestarzhang.cn/articles.html)
