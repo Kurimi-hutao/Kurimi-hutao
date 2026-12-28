@@ -20,9 +20,9 @@
 ## 量子力学笔记
 
 <!-- quantum:start -->
+- [46　Shor 九比特码——如何同时纠正比特翻转与相位翻转？](https://joestarzhang.cn/article--quantum-mechanics-lesson-046.html)
 - [45　相位翻转码——如何保护量子态的相对相位？](https://joestarzhang.cn/article--quantum-mechanics-lesson-045.html)
 - [44　量子纠错——如何保护未知量子态？](https://joestarzhang.cn/article--quantum-mechanics-lesson-044.html)
-- [43　Lindblad 主方程——如何连续描述开放量子系统的演化？](https://joestarzhang.cn/article--quantum-mechanics-lesson-043.html)
 <!-- quantum:end -->
 
 [浏览全部文章 →](https://joestarzhang.cn/articles.html)
