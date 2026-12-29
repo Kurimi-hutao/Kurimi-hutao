@@ -20,9 +20,9 @@
 ## 量子力学笔记
 
 <!-- quantum:start -->
+- [47　稳定子形式与码距——如何统一理解量子纠错码？](https://joestarzhang.cn/article--quantum-mechanics-lesson-047.html)
 - [46　Shor 九比特码——如何同时纠正比特翻转与相位翻转？](https://joestarzhang.cn/article--quantum-mechanics-lesson-046.html)
 - [45　相位翻转码——如何保护量子态的相对相位？](https://joestarzhang.cn/article--quantum-mechanics-lesson-045.html)
-- [44　量子纠错——如何保护未知量子态？](https://joestarzhang.cn/article--quantum-mechanics-lesson-044.html)
 <!-- quantum:end -->
 
 [浏览全部文章 →](https://joestarzhang.cn/articles.html)
