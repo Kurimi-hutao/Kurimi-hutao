@@ -20,9 +20,9 @@ I write short lessons in Chinese, following questions from wave–particle duali
 ## Quantum mechanics notes
 
 <!-- quantum:start -->
+- [50　表面码——如何利用二维局域校验保护量子信息？](https://joestarzhang.cn/article--quantum-mechanics-lesson-050.html)
 - [49　Steane 七比特码——如何利用汉明码定位量子错误？](https://joestarzhang.cn/article--quantum-mechanics-lesson-049.html)
 - [48　CSS 量子纠错码——如何利用经典线性码构造量子码？](https://joestarzhang.cn/article--quantum-mechanics-lesson-048.html)
-- [47　稳定子形式与码距——如何统一理解量子纠错码？](https://joestarzhang.cn/article--quantum-mechanics-lesson-047.html)
 <!-- quantum:end -->
 
 [Browse all posts →](https://joestarzhang.cn/articles.html)
